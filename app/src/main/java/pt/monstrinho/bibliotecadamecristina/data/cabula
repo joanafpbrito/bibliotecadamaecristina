@@ -1,0 +1,35 @@
+//
+ Scaffold(
+        modifier = TODO(),
+        topBar = TODO(),
+        bottomBar = TODO(),
+        snackbarHost = TODO(),
+        floatingActionButton = TODO(),
+        floatingActionButtonPosition = TODO(),
+        containerColor = TODO(),
+        contentColor = TODO(),
+        contentWindowInsets = TODO(),
+        content = TODO()
+    )
+
+//
+Column / Row (
+        modifier = TODO(),
+        verticalArrangement = TODO(),
+        horizontalAlignment = TODO()
+    ) { }
+
+//
+ElevatedButton(
+        onClick = TODO(),
+        modifier = TODO(),
+        enabled = TODO(),
+        shape = TODO(),
+        colors = TODO(),
+        elevation = TODO(),
+        border = TODO(),
+        contentPadding = TODO(),
+        interactionSource = TODO()
+    ) { } // -> if Button add content
+
+//
